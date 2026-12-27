@@ -1,0 +1,17 @@
+Lilt English 0.4 · Local language model
+
+The vocabulary and pair counts are derived from the SymSpell project, Wolf Garbe.
+https://github.com/wolfgarbe/SymSpell
+SymSpell/frequency_dictionary_en_82_765.txt (blob 3682dedea3400a7f3ff34d521844c9c0c427ed74)
+SymSpell/frequency_bigramdictionary_en_243_342.txt (blob c7cfb005b460aa1e4b3462111ffaf08861bd4ffd)
+See SymSpell.txt. The input data are kept in Resources as plain UTF-8 without a BOM.
+Lilt adds a small English supplement, deduplicates words, log-scales the counts,
+and indexes the terms and adjacent pairs locally. No SymSpell program code is used.
+
+SymSpell credits the Google Books Ngram data and the Spell Checker Oriented Word Lists (SCOWL).
+Google Books Ngram data, Google, licensed under CC BY 3.0.
+https://storage.googleapis.com/books/ngrams/books/datasetsv2.html
+https://creativecommons.org/licenses/by/3.0/
+SCOWL, Kevin Atkinson and contributors. See SCOWL.txt.
+https://wordlist.aspell.net/scowl-readme/
+https://github.com/en-wl/wordlist/blob/master/Copyright
