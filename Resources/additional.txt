@@ -1,0 +1,15 @@
+# Frequency weights for local additions, grouped by usage.
+180000000 hello thanks please sorry really i'm it's don't
+110000000 you're i'll that's i'd i've can't won't didn't couldn't shouldn't wouldn't hasn't doesn't isn't let's we'll what's
+60000000 they're we've haven't there's here's you'll wasn't aren't she'd he'll they've
+50000000 hi okay hey yeah sure why welcome tomorrow tonight morning afternoon evening appreciate actually definitely probably available
+40000000 english chinese french spanish german japanese korean january february march april may june july august september october november december monday tuesday wednesday thursday friday saturday sunday
+33000000 university international application language engineer engineering research development information technology programming computer software electrical environment electricity analysis project opportunity appointment schedule
+20000000 internet email online laptop phone browser keyboard mobile video photo message website download upload screenshot app password login username account iphone ipad macos windows android macbook
+11000000 professor internship recommendation scholarship interview exchange algorithm machine python swift linux javascript github wifi bluetooth hardware airport yes autocorrect autocomplete
+8000000 ios chatgpt openai google instagram youtube netflix zoom wechat spotify discord tiktok reddit apple microsoft chat display dictionary suggestion prediction awesome
+5000000 electronic electronics circuits voltage current simulation calculus physics signals robotics database architecture semiconductor energy transformer education
+4000000 whatsapp telegram gmail icloud imessage airpods airplay airdrop prompt assistant
+2400000 xcode appkit swiftui inputmethodkit codex terminal vscode typescript react docker kubernetes thunderbolt usb api pdf html json css cpu gpu ai sql
+1600000 pinyin shanghai beijing tianjin osaka helsinki tokyo finland italy norway china london paris europe australian canada australia ielts toefl
+500000 stm autocapitalization autocorrection lilt gitlab photoshop matlab numpy pandas podcast vlog emoji
