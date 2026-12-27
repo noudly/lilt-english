@@ -1,0 +1,17 @@
+# Local builds and release bundles
+/.build/
+/dist/
+*.app/
+*.zip
+*.dmg
+*.dSYM/
+
+# macOS, Xcode and script caches
+.DS_Store
+._*
+xcuserdata/
+DerivedData/
+__pycache__/
+*.py[cod]
+.env
+.env.*
