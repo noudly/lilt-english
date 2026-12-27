@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220" role="img" aria-labelledby="title desc">
+  <title id="title">Complete one word with Space</title>
+  <desc id="desc">The prefix li brings up a row of five candidates, with like selected. Space inserts like followed by a blank and dismisses the row.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.5">
+      <stop stop-color="#11151e"/><stop offset=".47" stop-color="#1b2535"/><stop offset="1" stop-color="#121821"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#495365"/><stop offset="1" stop-color="#343c4a"/>
+    </linearGradient>
+    <linearGradient id="blue" x2="0.2" y2="1">
+      <stop stop-color="#198aff"/><stop offset="1" stop-color="#006de5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="220" rx="24" fill="url(#bg)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" fill="#f7f9ff">
+    <g font-size="13" font-weight="600" letter-spacing="2.4" fill="#a3b5cf">
+      <text x="48" y="51">TYPING</text><text x="713" y="51">AFTER SPACE</text>
+    </g>
+    <g font-size="34"><text x="47" y="103">I would <tspan fill="#e5efff" text-decoration="underline">li</tspan><tspan fill="#409aff">│</tspan></text>
+      <text x="712" y="103">I would like <tspan fill="#409aff">│</tspan></text></g>
+    <g transform="translate(137 121)">
+      <rect y="4" width="389" height="43" rx="21.5" fill="#070a10" opacity=".38"/>
+      <rect width="389" height="43" rx="21.5" fill="url(#glass)" stroke="#6b778b"/>
+      <rect x="4" y="4" width="69" height="35" rx="17.5" fill="url(#blue)"/>
+      <g font-size="18" font-weight="500">
+        <text x="13" y="28"><tspan font-size="12">1</tspan> like</text>
+        <text x="84" y="28"><tspan fill="#c3cbd8" font-size="12">2</tspan> likely</text>
+        <text x="159" y="28"><tspan fill="#c3cbd8" font-size="12">3</tspan> live</text>
+        <text x="222" y="28"><tspan fill="#c3cbd8" font-size="12">4</tspan> list</text>
+        <text x="278" y="28"><tspan fill="#c3cbd8" font-size="12">5</tspan> limit</text>
+      </g>
+      <path d="M349 7v29" stroke="#707b8b"/><path d="M363 19l6 6 6-6" fill="none" stroke="#d1d8e3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(541 78)">
+      <rect y="3" width="103" height="38" rx="10" fill="#0c111c"/>
+      <rect width="103" height="38" rx="10" fill="#2b3544" stroke="#596a80"/>
+      <text x="51.5" y="25" text-anchor="middle" font-size="17">Space</text>
+      <path d="M118 19h27m-8-8 8 8-8 8" stroke="#9eadc0" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
